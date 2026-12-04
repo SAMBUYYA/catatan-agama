@@ -1,0 +1,60 @@
+<!--
+  CONTOH LENGKAP: semua jenis tulisan ada di sini. Salin bagian yang dibutuhkan.
+  Setiap berkas catatan harus berakhir dengan: <script src="../js/kirim.js"></script>
+  Atribut catatan-item:
+    id        nama unik tanpa spasi (dipakai untuk tautan)
+    kategori  nama kelompok, harus sama dengan di pengaturan.html (daftar-kategori)
+    nilai     urutan di dalam kategori, kecil = atas, boleh desimal (1,5)
+-->
+<catatan-item id="contoh-lengkap" kategori="Panduan" nilai="1">
+
+  <!-- Judul dan tanggal: satu kali di awal -->
+  <judul-catatan>Contoh Lengkap Semua Format</judul-catatan>
+  <tanggal-catatan>2 Desember 2026</tanggal-catatan>
+
+  <!-- Paragraf biasa -->
+  <paragraf-catatan>Ini paragraf biasa. Tulis seperti di buku, dan bila terlalu panjang, barisnya turun otomatis dan tetap pas dengan garis buku.</paragraf-catatan>
+
+  <!-- Subjudul untuk membagi bagian -->
+  <subjudul-catatan>Subjudul</subjudul-catatan>
+  <paragraf-catatan>Gunakan subjudul untuk memisahkan topik di dalam satu catatan.</paragraf-catatan>
+
+  <!-- Tulisan Arab -->
+  <subjudul-catatan>Tulisan Arab</subjudul-catatan>
+  <!-- Satu blok Arab penuh (kanan ke kiri): -->
+  <paragraf-arab>بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</paragraf-arab>
+  <!-- Kata Arab di tengah kalimat biasa: -->
+  <paragraf-catatan>Salam ditulis <teks-arab>السَّلَامُ عَلَيْكُمْ</teks-arab> yang berarti semoga keselamatan bagimu.</paragraf-catatan>
+
+  <!-- Tabel: baris pertama <sel-judul>, baris berikutnya <sel-isi>. Jumlah sel tiap baris harus sama. -->
+  <subjudul-catatan>Tabel</subjudul-catatan>
+  <tabel-catatan>
+    <baris-tabel><sel-judul>Huruf</sel-judul><sel-judul>Nama</sel-judul><sel-judul>Bunyi</sel-judul></baris-tabel>
+    <baris-tabel><sel-isi><teks-arab>ب</teks-arab></sel-isi><sel-isi>Ba</sel-isi><sel-isi>b</sel-isi></baris-tabel>
+    <baris-tabel><sel-isi><teks-arab>ت</teks-arab></sel-isi><sel-isi>Ta</sel-isi><sel-isi>t</sel-isi></baris-tabel>
+    <baris-tabel><sel-isi><teks-arab>ث</teks-arab></sel-isi><sel-isi>Tsa</sel-isi><sel-isi>ts</sel-isi></baris-tabel>
+  </tabel-catatan>
+
+  <!-- Sumber: boleh banyak. Tampil di tombol Sumber (kiri bawah) dan dibuka di webview. -->
+  <!-- Boleh dikelompokkan dengan <kelompok-sumber nama="...">. Tanpa nilai, urutan sesuai penulisan. -->
+  <kelompok-sumber nama="Aksara Arab">
+    <sumber-catatan href="https://id.wikipedia.org/wiki/Aksara_Arab">Wikipedia: Aksara Arab</sumber-catatan>
+  </kelompok-sumber>
+  
+  <kelompok-sumber nama="HTML">
+    <sumber-catatan href="https://id.wikipedia.org/wiki/HTML">Wikipedia: HTML</sumber-catatan>
+    <sumber-catatan href="https://developer.mozilla.org/id/docs/Web/HTML">MDN: HTML</sumber-catatan>
+  </kelompok-sumber>
+
+  <!-- Sumber yang cocok dengan <pola-sumber> di pengaturan.html otomatis dihitung di halaman Nomor -->
+  <kelompok-sumber nama="Hadits">
+    <!-- <sumber-catatan href="https://www.hadits.id/hadits/nasai/631">An-Nasa'i no. 631</sumber-catatan>
+    <sumber-catatan href="https://www.hadits.id/hadits/nasai/633">An-Nasa'i no. 633</sumber-catatan> -->
+  </kelompok-sumber>
+
+  <!-- Sumber di luar kelompok (jika ada kelompok lain) otomatis masuk "Lainnya" -->
+  <sumber-catatan href="https://id.wikipedia.org/wiki/CSS">Wikipedia: CSS</sumber-catatan>
+
+</catatan-item>
+
+<script src="../js/kirim.js"></script>

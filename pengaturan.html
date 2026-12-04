@@ -1,0 +1,43 @@
+<meta charset="utf-8">
+<!--
+  PENGATURAN BUKU CATATAN (dipakai oleh index.html dan nomor.html)
+  1. <daftar-kategori> : kategori dan urutannya. nilai kecil = di atas, boleh desimal (1,5).
+  2. <berkas-catatan>  : nama berkas di folder catatan/ yang ditampilkan. Hapus baris untuk menyembunyikan.
+  Urutan di halaman ditentukan nilai kategori, lalu atribut nilai="" pada catatan, bukan urutan baris di sini.
+-->
+<daftar-kategori>
+  <kategori-catatan nilai="0">Panduan</kategori-catatan>
+  <kategori-catatan nilai="1">Pengembangan Diri</kategori-catatan>
+  <kategori-catatan nilai="2">Teknologi</kategori-catatan>
+  <kategori-catatan nilai="3">Ibadah dan Bahasa</kategori-catatan>
+  <kategori-catatan nilai="4">Catatan Harian</kategori-catatan>
+</daftar-kategori>
+<berkas-catatan>00-contoh-lengkap.html</berkas-catatan>
+<!-- <berkas-catatan>01-kebiasaan-membaca.html</berkas-catatan>
+<berkas-catatan>02-belajar-html.html</berkas-catatan>
+<berkas-catatan>03-ide-proyek.html</berkas-catatan> -->
+<berkas-catatan>adzan-dan-iqamah.html</berkas-catatan>
+
+<!--
+  POLA SUMBER (opsional): untuk halaman "Nomor" (tombol kotak-kotak di kiri bawah).
+  Anda yang menentukan polanya:
+    nama          nama kelompok sumber
+    pola          alamat sumber. {nomor} = angka (wajib). {apa saja lain, mis. {judul}} = bagian alamat bebas
+    dari / sampai nomor terendah dan tertinggi yang ingin dicek
+  http/https dan "www." diabaikan. Boleh lebih dari satu baris pola-sumber.
+  Contoh: pola="https://www.namaweb.com/aa/{judul}/{nomor}" dari="1" sampai="300"
+  (Angka "sampai" di bawah hanya contoh, sesuaikan dengan jumlah sebenarnya.)
+-->
+<pola-sumber nama="Shahih Al-Bukhari" pola="https://www.hadits.id/hadits/bukhari/{nomor}" dari="1" sampai="7438"></pola-sumber>
+<pola-sumber nama="Shahih Muslim" pola="https://www.hadits.id/hadits/muslim/{nomor}" dari="1" sampai="3100"></pola-sumber>
+
+<pola-sumber nama="Sunan Abu Dawud" pola="https://www.hadits.id/hadits/abudawud/{nomor}" dari="1" sampai="5274"></pola-sumber>
+<pola-sumber nama="Jami' At-Tirmidzi" pola="https://www.hadits.id/hadits/tirmidzi/{nomor}" dari="1" sampai="3884"></pola-sumber>
+
+<pola-sumber nama="Sunan An-Nasa'i" pola="https://www.hadits.id/hadits/nasai/{nomor}" dari="1" sampai="5756"></pola-sumber>
+<pola-sumber nama="Sunan Ibnu Majah" pola="https://www.hadits.id/hadits/ibnmajah/{nomor}" dari="1" sampai="4339"></pola-sumber>
+
+<pola-sumber nama="Musnad Ahmad" pola="https://www.hadits.id/hadits/ahmad/{nomor}" dari="1" sampai="1437"></pola-sumber>
+
+
+<script src="js/kirim-pengaturan.js"></script>
