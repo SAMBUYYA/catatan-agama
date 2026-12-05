@@ -28,11 +28,12 @@ catatan-item{margin-bottom:28px}
 /* ====== STYLE TAG KUSTOM CATATAN ====== */
 /* Semua teks memakai tinggi baris yang sama (--baris), jadi pas dengan garis buku berapa pun ukuran fontnya */
 /* Teks diturunkan sedikit (top:...px) supaya duduk tepat di atas garis seperti buku tulis, bukan di tengah baris */
-catatan-item{--baris:32px;display:block;min-width:0;background:var(--kertas);border:1px solid var(--garis);border-radius:6px;padding:calc(var(--baris)*2) 48px var(--baris);line-height:var(--baris);
+catatan-item{--baris:32px;--baris-negatif:-32px;display:block;min-width:0;background:var(--kertas);border:1px solid var(--garis);border-radius:6px;padding:calc(var(--baris)*2) 48px var(--baris);line-height:var(--baris);
   background-image:repeating-linear-gradient(transparent 0 calc(var(--baris) - 1px),color-mix(in srgb,var(--garis) 55%,transparent) calc(var(--baris) - 1px) var(--baris))}
 judul-catatan{display:block;position:relative;top:1px;font-size:1.7rem;font-weight:600;line-height:var(--baris);margin:0}
 tanggal-catatan{display:block;position:relative;top:6px;font-family:var(--sans);font-size:.78rem;color:var(--redup);line-height:var(--baris);margin:0 0 var(--baris);letter-spacing:.03em}
 paragraf-catatan{display:block;position:relative;top:5px;font-size:1.05rem;line-height:var(--baris);margin:0 0 var(--baris)}
+paragraf-catatan-kecil{display:block;position:relative;font-size:1.05rem;line-height:var(--baris);margin:var(--baris-negatif) 0 var(--baris); color: var(--aksen); outline: 1px dashed red; text-align: center;}
 subjudul-catatan{display:block;position:relative;top:4px;font-size:1.2rem;font-weight:600;line-height:var(--baris);margin:var(--baris) 0 0;color:var(--aksen)}
 /* Tulisan Arab: 2 baris tinggi supaya harakat tidak bertabrakan, tetap pas dengan garis */
 paragraf-arab{display:block;position:relative;top:var(--geser-arab,16px);direction:rtl;text-align:right;font-family:'LPMQ IsepMisbah','Amiri','Noto Naskh Arabic','Traditional Arabic',serif;font-size:1.6rem;line-height:calc(var(--baris)*2);margin:0 0 var(--baris)}
