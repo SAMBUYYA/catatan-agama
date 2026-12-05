@@ -13,9 +13,29 @@
   <header class="nomor-kepala">
     <a class="kembali" href="index.html">← Kembali ke catatan</a>
     <div class="nomor-judul">Nomor Sumber</div>
-    <p class="nomor-ket">Nomor yang sudah dipakai dan yang masih bolong. Pola diatur di pengaturan.html.</p>
+    <p class="nomor-ket">Nomor yang sudah dipakai dan yang masih bolong, dari semua halaman. Ketuk nomor untuk melihat sumbernya. Pola diatur di pengaturan.html.</p>
   </header>
   <main id="nomorIsi"><p class="memuat">Memuat…</p></main>
+</div>
+
+<!-- Tombol kiri bawah: popup Halaman (sama seperti di index.html) -->
+<div class="fab" id="fab">
+  <div class="popup-judul" id="popupHalaman"></div>
+  <button id="btnHalaman" hidden title="Halaman lain" aria-label="Halaman lain"></button>
+</div>
+
+<!-- Webview sumber: Tutup, Buka catatan (catatan yang memakai nomor ini), Buka di tab baru -->
+<div class="webview" id="webview">
+  <div class="wv-kotak">
+    <div class="wv-bar">
+      <button id="wvTutup">✕ Tutup</button>
+      <span class="url" id="wvUrl"></span>
+      <div class="wv-catatan" id="wvCatatan"></div>
+      <a id="wvTab" target="_blank" rel="noopener">Buka di tab baru</a>
+    </div>
+    <iframe id="wvFrame" title="Sumber" referrerpolicy="no-referrer"></iframe>
+    <div class="wv-info">Jika halaman kosong, situs tersebut melarang ditampilkan di dalam webview. Gunakan “Buka di tab baru”.</div>
+  </div>
 </div>
 
 <script src="js/muat.js"></script>

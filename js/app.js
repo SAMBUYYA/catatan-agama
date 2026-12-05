@@ -6,10 +6,15 @@
 
   // 1. Gabungkan catatan ke halaman utama
   // Muat pengaturan.html dan semua berkas catatan (js/muat.js), tanpa server.
-  const {peng,hasil}=await muatBuku();
+  const {peng,hasil,halaman,ini}=await muatBuku();
+
+  // 0. Popup Halaman (kiri bawah). Dipasang lebih dulu supaya tetap bisa dipakai walau halaman ini kosong.
+  const popH=$('popupHalaman');
+  pasangPopupHalaman(halaman,()=>{popJ.classList.remove('buka');popS.classList.remove('buka')});
+
   hasil.forEach(h=>{if(!h)return;const t=document.createElement('template');t.innerHTML=h;isi.appendChild(t.content)});
   if(!isi.children.length){
-    isi.innerHTML='<catatan-item><judul-catatan>Belum ada catatan yang termuat</judul-catatan><paragraf-catatan>Periksa pengaturan.html, dan pastikan setiap berkas catatan berakhir dengan baris script kirim.js.</paragraf-catatan></catatan-item>';
+    isi.innerHTML='<catatan-item><judul-catatan>Belum ada catatan yang termuat</judul-catatan><paragraf-catatan>Periksa pengaturan.html (apakah halaman ini terdaftar di <halaman-buku> dan berkas catatannya ada), dan pastikan setiap berkas catatan berakhir dengan baris script kirim.js.</paragraf-catatan></catatan-item>';
     return;
   }
   // Urutkan catatan: nilai kategori, lalu nilai catatan (angka kecil dulu, boleh desimal)
@@ -74,8 +79,8 @@
     const a=e.target.closest('button[data-href]'); if(!a)return; e.preventDefault(); e.stopPropagation();
     bukaWebview(a.dataset.href);
   });
-  btnJ.onclick=e=>{e.stopPropagation();popS.classList.remove('buka');popJ.classList.toggle('buka');const a=popJ.querySelector('a.aktif');if(a&&popJ.classList.contains('buka'))a.scrollIntoView({block:'nearest'})};
-  btnS.onclick=e=>{e.stopPropagation();popJ.classList.remove('buka');popS.classList.toggle('buka')};
+  btnJ.onclick=e=>{e.stopPropagation();popS.classList.remove('buka');popH.classList.remove('buka');popJ.classList.toggle('buka');const a=popJ.querySelector('a.aktif');if(a&&popJ.classList.contains('buka'))a.scrollIntoView({block:'nearest'})};
+  btnS.onclick=e=>{e.stopPropagation();popJ.classList.remove('buka');popH.classList.remove('buka');popS.classList.toggle('buka')};
   document.addEventListener('click',e=>{if(!e.target.closest('.fab')){popJ.classList.remove('buka');popS.classList.remove('buka')}});
   cekScroll();
 
@@ -99,4 +104,6 @@
     const t=document.getElementById(decodeURIComponent(location.hash.slice(1)));
     if(t){setAktif(t.id);kunci=Date.now()+500;t.scrollIntoView({behavior:'instant',block:'start'});setTimeout(()=>{cekScroll();progres()},600)}
   }
+
+  ingatScroll();
 })();

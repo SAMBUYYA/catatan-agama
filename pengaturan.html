@@ -19,7 +19,21 @@
 <berkas-catatan>adzan-dan-iqamah.html</berkas-catatan>
 
 <!--
-  POLA SUMBER (opsional): untuk halaman "Nomor" (tombol kotak-kotak di kiri bawah).
+  HALAMAN (popup "Halaman" di kiri bawah): kelompokkan catatan per halaman index. Pengaturan tetap satu berkas ini.
+    berkas   = nama berkas index-nya (salin index.html jadi index-NAMA.html, tidak perlu pengaturan lain)
+    judul    = nama di popup,  kategori = pengelompok di popup
+  <berkas-catatan> di LUAR <halaman-buku> (seperti di atas) tampil di index.html.
+  Halaman jenis lain tanpa catatan (mis. nomor.html) didaftarkan dengan blok kosong, tanpa <berkas-catatan> di dalamnya.
+  Popup baru muncul kalau ada lebih dari satu halaman.
+-->
+<halaman-buku berkas="index.html" judul="Index" kategori="Utama"></halaman-buku>
+<halaman-buku berkas="index-contoh.html" judul="Halaman Contoh" kategori="Tema">
+  <berkas-catatan>05-contoh-halaman-kedua.html</berkas-catatan>
+</halaman-buku>
+<halaman-buku berkas="nomor.html" judul="Nomor" kategori="Alat"></halaman-buku>
+
+<!--
+  POLA SUMBER (opsional): untuk halaman "Nomor" (dibuka lewat popup Halaman di kiri bawah).
   Anda yang menentukan polanya:
     nama          nama kelompok sumber
     pola          alamat sumber. {nomor} = angka (wajib). {apa saja lain, mis. {judul}} = bagian alamat bebas

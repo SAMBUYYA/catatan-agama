@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Halaman Contoh</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600&family=Inter:wght@400;500&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Kategori, daftar berkas catatan, dan pola nomor sumber diatur di pengaturan.html -->
+
+<!-- Semua catatan dimuat otomatis ke sini dari folder catatan/ -->
+<div class="halaman">
+  <main id="isi"></main>
+</div>
+
+<!-- Tombol kiri bawah: daftar judul dan sumber -->
+<div class="fab" id="fab">
+  <div class="popup-judul" id="popupHalaman"></div>
+  <div class="popup-judul" id="popupJudul"></div>
+  <div class="popup-judul" id="popupSumber"></div>
+  <button id="btnHalaman" hidden title="Halaman lain" aria-label="Halaman lain"></button>
+  <button id="btnJudul">☰ Daftar Judul</button>
+  <button id="btnSumber"></button>
+</div>
+
+<!-- Webview sumber -->
+<div class="webview" id="webview">
+  <div class="wv-kotak">
+    <div class="wv-bar">
+      <button id="wvTutup">✕ Tutup</button>
+      <span class="url" id="wvUrl"></span>
+      <a id="wvTab" target="_blank" rel="noopener">Buka di tab baru</a>
+    </div>
+    <iframe id="wvFrame" title="Sumber" referrerpolicy="no-referrer"></iframe>
+    <div class="wv-info">Jika halaman kosong, situs tersebut melarang ditampilkan di dalam webview. Gunakan “Buka di tab baru”.</div>
+  </div>
+</div>
+
+<script src="js/muat.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

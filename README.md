@@ -10,6 +10,13 @@
 - `js/kirim.js`: dipasang di akhir setiap berkas catatan
 - `catatan/`: satu berkas = satu catatan. Contoh lengkap: `00-contoh-lengkap.html`; kerangka kosong: `_kosong.html`
 
+## Banyak halaman index
+- Pengaturan tetap satu: `pengaturan.html`. Salin `index.html` menjadi `index-NAMA.html` (tanpa pengaturan lain).
+- Di `pengaturan.html`, kelompokkan catatannya: `<halaman-buku berkas="index-NAMA.html" judul="..." kategori="...">` berisi `<berkas-catatan>` milik halaman itu. `<berkas-catatan>` di luar `<halaman-buku>` tampil di `index.html`.
+- Contoh siap pakai: `index-contoh.html` (di folder yang sama dengan `index.html`) dan `catatan/05-contoh-halaman-kedua.html`, sudah didaftarkan di `pengaturan.html`. Hapus ketiganya (dan blok `<halaman-buku>`-nya) kalau tidak dipakai.
+- Popup "Halaman" (ikon kotak-kotak, kiri bawah) hanya judul dan kategori, muncul bila ada lebih dari satu halaman. `nomor.html` menggabungkan catatan semua halaman.
+- Halaman jenis lain tanpa catatan (mis. `nomor.html`) didaftarkan sebagai blok `<halaman-buku>` kosong, dan ikut tampil di popup yang sama. Tombol popup ada di kiri bawah, baik di `index.html` maupun `nomor.html`.
+
 ## Menjalankan
 Cukup klik dua kali `index.html`. Tidak perlu server atau framework. Catatan dimuat lewat iframe tersembunyi dan `js/kirim.js`.
 
@@ -26,3 +33,4 @@ Cukup klik dua kali `index.html`. Tidak perlu server atau framework. Catatan dim
 Buka `nomor.html` (ada tautan kembali ke `index.html`). Polanya Anda tentukan di `pengaturan.html`:
 `<pola-sumber nama="..." pola="https://www.namaweb.com/aa/{judul}/{nomor}" dari="1" sampai="300">`
 `{nomor}` wajib, bagian lain dalam kurung kurawal cocok dengan apa saja. Boleh lebih dari satu pola.
+Mengetuk nomor yang sudah ada membuka webview sumber. Tombol "Buka catatan" menuju catatan yang memakai nomor itu (tab baru); jika lebih dari satu catatan, muncul menu pilihan.
