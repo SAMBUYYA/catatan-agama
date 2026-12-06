@@ -28,7 +28,7 @@
   }).forEach(o=>isi.appendChild(o.n));
   const items=[...isi.querySelectorAll('catatan-item')];
   const judulDari=n=>n.querySelector('judul-catatan').textContent;
-  const sumberDari=n=>[...n.querySelectorAll('sumber-catatan')].map(s=>{const k=s.closest('kelompok-sumber');return {t:s.textContent,h:s.getAttribute('href'),g:k?(k.getAttribute('nama')||'Lainnya'):null}});
+  const sumberDari=n=>[...n.querySelectorAll('sumber-catatan')].map(s=>{const k=s.closest('kelompok-sumber');return {t:s.textContent,h:s.getAttribute('href'),g:k?((k.getAttribute('nama')||'').split('|').map(z=>z.replace(/\s+/g,' ').trim()).filter(Boolean).join('\n')||'Lainnya'):null}});
 
   // 2. Daftar judul
   let kPrev=null;

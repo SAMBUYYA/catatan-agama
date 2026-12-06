@@ -70,7 +70,7 @@ catatan-item.aktif::before{opacity:1}
 /* sumber yang sedang dibuka di webview */
 .popup-judul button.aktif{background:var(--aksen-muda);color:var(--aksen);font-weight:600}
 .popup-judul button.aktif small::after{content:" · sedang dibuka";color:var(--aksen)}
-.popup-judul .kepala-kat{padding:12px 12px 4px;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--aksen);font-weight:500;border-bottom:1px solid var(--garis);margin-bottom:4px}
+.popup-judul .kepala-kat{white-space:pre-line;padding:12px 12px 4px;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--aksen);font-weight:500;border-bottom:1px solid var(--garis);margin-bottom:4px}
 .popup-judul .kepala-kat:first-child{padding-top:4px}
 .popup-judul .kepala{padding:6px 12px 8px;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--redup)}
 .popup-judul .kosong{display:block;padding:6px 12px;color:var(--redup);font-size:.85rem}
